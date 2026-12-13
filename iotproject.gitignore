@@ -1,0 +1,4 @@
+.venv/
+.venv-1/
+__pycache__/
+telemetry_log.csv
